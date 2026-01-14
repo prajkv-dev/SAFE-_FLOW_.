@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Entry Passes — SafeFlow AI Navigator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="header">
+  <div class="brand">SafeFlow<span class="accent">AI</span> Navigator</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="userflow.html">User Flow</a>
+    <a href="techstack.html">Tech Stack</a>
+    <a href="architecture.html">Architecture</a>
+    <a class="active" href="passes.html">Entry Passes</a>
+    <a href="monitor.html">Crowd Monitor</a>
+    <a href="navigation.html">AR Navigation</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="admin.html">Admin</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Generate Adaptive QR Pass</h1>
+  <form id="passForm" class="form">
+    <label>Full Name
+      <input type="text" name="fullName" required />
+    </label>
+    <label>Visit Purpose
+      <input type="text" name="purpose" required />
+    </label>
+    <label>Preferred Entry Time
+      <input type="time" name="entryTime" required />
+    </label>
+    <button type="submit" class="btn btn-primary">Generate Pass</button>
+  </form>
+
+  <div id="passResult" class="card hidden">
+    <h3>Your Pass</h3>
+    <p id="passMeta"></p>
+    <canvas id="qrCanvas" width="180" height="180"></canvas>
+    <p class="muted">This pass auto‑adjusts if congestion exceeds thresholds.</p>
+  </div>
+</main>
+
+<footer class="footer">© 2026 SafeFlow AI Navigator</footer>
+</body>
+</html>
